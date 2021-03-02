@@ -12,8 +12,9 @@ If you are using this application in a unix OS (ubuntu, raspbian, etc.) you may 
 
 ```
     chmod +x “name of the file”
+```
 
-Then, if you execute the app, it will pop up a window with the app. If you have a DynaLoRa-USB device connected to your computer, it will automatically connect to it. However, if you don’t have any, no message will be shown and a message will appear at the bottom of the window. 
-If you connect a DynaLoRa-USB and want to connect it with the app, just go to “Device/Connect Device” option and click it. This will automatically detect the device you connected and will bind the app with it. 
+Then, if you execute the app, it will pop up a window with the app. If you have a **DynaLoRa-USB** device connected to your computer, it will automatically connect to it. However, if you don’t have any, no message will be shown and a message will appear at the bottom of the window. 
+If you connect a **DynaLoRa-USB** and want to connect it with the app, just go to `“Device/Connect Device”` option and click it. This will automatically detect the device you connected and will bind the app with it. 
 
 Now you can start sending messages throw the DynaLoRa-USB and receive them from another device. 
