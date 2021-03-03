@@ -6,7 +6,7 @@ When you execute the application, the first thing you will see is this:
 * If no device is connected to the computer
 
 [Img1](https://postimg.cc/ZBz2q5J9)
-![No device connected.](https://postimg.cc/ZBz2q5J9)
+![](https://postimg.cc/ZBz2q5J9)
 
 * If a device is connected to the computer
 
