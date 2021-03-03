@@ -39,37 +39,37 @@ In the application menu you will find different options:
 
 * **Device**: This menu provides options related to the DynaLoRa-USB device. Those options are: 
 
-Connect Device: This option is to connect a device with the application. When a device is already connected, it will show a message informing about the state of the application.
+  * **Connect Device**: This option is to connect a device with the application. When a device is already connected, it will show a message informing about the state of the application.
 
-Disconnect Device: This option gives the option of disconnecting the device that is currently connected. If no device is connected it will show an error message.  
+  * **Disconnect Device**: This option gives the option of disconnecting the device that is currently connected. If no device is connected it will show an error message.  
 
-Info: This option shows a message with technical information about the device that is connected to the application. If no device is connected, it will show an error message. 
+  * **Info**: This option shows a message with technical information about the device that is connected to the application. If no device is connected, it will show an error message. 
 
-Help: This menu option is for getting access to the DynaLoRa-USB wiki, the application manual and reporting errors. The options are: 
+* **Help**: This menu option is for getting access to the DynaLoRa-USB wiki, the application manual and reporting errors. The options are: 
 
-Report: This option leads to the web of BHDynamics, where you can report any bug, fixes or additions that application needs. 
+  * **Report**: This option leads to the web of BHDynamics, where you can report any bug, fixes or additions that application needs. 
 
-Tutorials: This options leads to the different tutorials and documentation of the different devices and also the application. 
+  * **Tutorials**: This options leads to the different tutorials and documentation of the different devices and also the application. 
 
-Info: This option shows information about the application and it’s status. 
+  * **Info**: This option shows information about the application and it’s status. 
 
-View: Currently under development. 
+* **View**: Currently under development. 
 
 
 ## Sending Commands
 
 When a DynaLoRa-USB device is connected with the app, it is possible to send commands to it. To do this follow this steps:
 
-Choose between the different commands and click the button. This will display the command name in the box. 
-Write the different parameters in the box provided for it.
-Click SEND button or just press ENTER to send the command to the device. 
-If the command is an auto-send type, the only thing to be done is to click the button of the command. 
+1. Choose between the different commands and click the button. This will display the command name in the box. 
+2. Write the different parameters in the box provided for it.
+3. Click **SEND** button or just press **ENTER** to send the command to the device. 
+4. If the command is an auto-send type, the only thing to be done is to click the button of the command. 
 
-After doing this, the command sent will be displayed in the Log text-box. Every response of the device will also be displayed. This text follows a specific format: [Out] Will appear before a line that represents the command sent; [In] Will be displayed before every message received from another device; and [System] will appear before every message sent by the device, telling it’s status, informing about an error, etc. 
+After doing this, the command sent will be displayed in the Log text-box. Every response of the device will also be displayed. This text follows a specific format: **[Out]** Will appear before a line that represents the command sent; **[In]** Will be displayed before every message received from another device; and **[System]** will appear before every message sent by the device, telling it’s status, informing about an error, etc. 
 
 ## Commands
 
-This section will aim to explain the different commands, the parameters they need and support and some special specifications. Some commands are auto-send. When the button of the command is pressed, the sending process will be made automatically. (Commands with this option will be marked with (A) near the name.)
+This section will aim to explain the different commands, the parameters they need and support and some special specifications. Some commands are auto-send. When the button of the command is pressed, the sending process will be made automatically. (Commands with this option will be marked with **(A)** near the name.)
 
     **TX - Direct transmission** 
 
