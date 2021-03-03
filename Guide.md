@@ -9,19 +9,19 @@ When you execute the application, the first thing you will see is this:
 
 * If a device is connected to the computer
 
-[Img2](https://postimg.cc/jns1z3wt)
+[![Inicio-Conectado.png](https://i.postimg.cc/yx9zCw7g/Inicio-Conectado.png)](https://postimg.cc/jns1z3wt)
 
 The application is going to inform about everything related with the DynaLoRa-USB connected. If the device is disconnected from the computer, the app will show this message: 
 
-[Img3](https://postimg.cc/Mvp4H4JY)
+[![Desconexi-n.png](https://i.postimg.cc/yYmzQ4f2/Desconexi-n.png)](https://postimg.cc/Mvp4H4JY)
 
 Followed by this dialog: 
 
-[Img4](https://postimg.cc/7C2jD2r8)
+[![Something-went-wrong.png](https://i.postimg.cc/Zq7m88fR/Something-went-wrong.png)](https://postimg.cc/7C2jD2r8)
 
 Now a tutorial of the UI's distribution and it’s functions.
 
-[Img5](https://postimg.cc/nX5N615G) 
+[![Completo-conectado-daticos.png](https://i.postimg.cc/SKNqYTf3/Completo-conectado-daticos.png)](https://postimg.cc/nX5N615G)
 
 In the application menu you will find different options: 
 
