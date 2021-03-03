@@ -53,7 +53,7 @@ In the application menu you will find different options:
 
   * **Info**: This option shows information about the application and it’s status. 
 
-* **View**: Currently under development. 
+* _**View**: Currently under development._ 
 
 
 ## Sending Commands
