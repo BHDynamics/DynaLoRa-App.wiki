@@ -25,19 +25,19 @@ Now a tutorial of the UI's distribution and it’s functions.
 
 In the application menu you will find different options: 
 
-* File: This menu provides options related to the application’s functionality and log management. The options are: 
+* **File**: This menu provides options related to the application’s functionality and log management. The options are: 
 
-  * Open Log: Opens the selected text file and shows it’s content in the log text-box. The file format for the DynaLoRa-App has a “.log” extension.
+  * **Open Log**: Opens the selected text file and shows it’s content in the log text-box. The file format for the DynaLoRa-App has a “.log” extension.
 
-  * Save Log: Saves the current log into a file located in the users home directory. Don’t worry about not finding this folder, the application will show the path in the information box situated in the bottom left corner of the window. 
+  * **Save Log**: Saves the current log into a file located in the users home directory. Don’t worry about not finding this folder, the application will show the path in the information box situated in the bottom left corner of the window. 
 
-  * Save Log As: Gives the user the option to save the current log in the folder or path they prefer, by selecting it in a dialog. 
+  * **Save Log As**: Gives the user the option to save the current log in the folder or path they prefer, by selecting it in a dialog. 
 
-  * Clear Log: Clears the current log and leaves the log text-box empty. 
+  * **Clear Log**: Clears the current log and leaves the log text-box empty. 
 
-  * Exit: This option is used to close the application. 
+  * **Exit**: This option is used to close the application. 
 
-* Device: This menu provides options related to the DynaLoRa-USB device. Those options are: 
+* **Device**: This menu provides options related to the DynaLoRa-USB device. Those options are: 
 
 Connect Device: This option is to connect a device with the application. When a device is already connected, it will show a message informing about the state of the application.
 
