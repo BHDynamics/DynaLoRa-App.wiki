@@ -5,23 +5,23 @@ When you execute the application, the first thing you will see is this:
 
 * If no device is connected to the computer
 
-![](https://postimg.cc/ZBz2q5J9)
+![Img1](https://postimg.cc/ZBz2q5J9)
 
 * If a device is connected to the computer
 
-![](https://postimg.cc/jns1z3wt)
+![Img2](https://postimg.cc/jns1z3wt)
 
 The application is going to inform about everything related with the DynaLoRa-USB connected. If the device is disconnected from the computer, the app will show this message: 
 
-![](https://postimg.cc/Mvp4H4JY)
+![Img3](https://postimg.cc/Mvp4H4JY)
 
 Followed by this dialog: 
 
-![](https://postimg.cc/7C2jD2r8)
+![Img4](https://postimg.cc/7C2jD2r8)
 
 Now a tutorial of the UI's distribution and it’s functions.
 
-![](https://postimg.cc/nX5N615G) 
+![Img5](https://postimg.cc/nX5N615G) 
 
 In the application menu you will find different options: 
 
