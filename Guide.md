@@ -71,35 +71,35 @@ After doing this, the command sent will be displayed in the Log text-box. Every 
 
 This section will aim to explain the different commands, the parameters they need and support and some special specifications. Some commands are auto-send. When the button of the command is pressed, the sending process will be made automatically. (Commands with this option will be marked with **(A)** near the name.)
 
-    **TX - Direct transmission** 
+    TX - Direct transmission 
 
 This command transmits text. For using it, just write the text in the parameters field and click send button. 
 
 
-    **PLQ - Place in queue**
+    PLQ - Place in queue
 
 This command places some message in the message queue. Just write the text to place in the queue and click the sending button. 
 
     
-    **TXQ - Send queue (A)**
+    TXQ - Send queue (A)
 
 This command sends all messages placed in the queue, removing them from it at the same time. 
 
     
-    **FQ - Flush queue (A)**
+    FQ - Flush queue (A)
 
 This command clears the queue. WARNING No text nor message will be sent with this command, this only clears the queue. 
 
 
-    **RX_ON - Listen for messages (A)**
+    RX_ON - Listen for messages (A
 
 This command sets the DynaLoRa-USB device to listen for new messages received from other devices. This option is not set to true by default. If a device is not receiving messages, please use this command to ensure that the device is set to receive messages. 
 
-    **RX_OFF - Listen for messages (A)**
+    RX_OFF - Listen for messages (A)
 
 This command sets the DynaLoRa-USB device to stop listening for messages. If the device is not listening it won’t do anything. 
     
-    **RBT - REBOOT (A)**
+    RBT - REBOOT (A)
 
 This command reboots the device. This will not erase the code from the device. If the RGB led is not green, use this command to reboot it. This can happen for many reasons, but using the command will reset everything and make the device work correctly again. For this command is important to uncheck the String-type 
 
