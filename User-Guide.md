@@ -1,5 +1,3 @@
-# User Guide
-
 DynaLoRa-App is a cross platform desktop application, which means that it can be used in every OS that is built for. It will use native graphic interfaces and environments for saving data, connecting devices, etc. 
 When you execute the application, the first thing you will see is this: 
 
